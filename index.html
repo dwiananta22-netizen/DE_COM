@@ -1,0 +1,140 @@
+<!DOCTYPE html><html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DE_COM | E-Commerce Toko Komputer</title>
+  <style>
+    :root{
+      --primary:#0f172a;
+      --accent:#2563eb;
+      --bg:#f1f5f9;
+      --card:#ffffff;
+    }
+    body{margin:0;font-family:Segoe UI,Arial;background:var(--bg)}
+    header{background:var(--primary);color:#fff;padding:25px;text-align:center}
+    header h1{margin:0;font-size:32px}
+    nav{margin-top:10px}
+    nav a{color:#93c5fd;margin:0 12px;text-decoration:none;font-weight:500}
+    .hero{background:linear-gradient(135deg,#2563eb,#1e40af);color:#fff;padding:45px;text-align:center}
+    .container{padding:30px}
+    h2{color:#020617;margin-bottom:20px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+    .card{background:var(--card);border-radius:16px;padding:20px;box-shadow:0 8px 20px rgba(0,0,0,.1);transition:.3s}
+    .card:hover{transform:translateY(-6px)}
+    .price{color:#16a34a;font-weight:700;font-size:18px}
+    .badge{display:inline-block;background:#dc2626;color:#fff;font-size:12px;padding:4px 8px;border-radius:8px;margin-bottom:8px}
+    button{background:var(--accent);color:#fff;border:none;padding:10px 14px;border-radius:10px;cursor:pointer;margin-top:10px}
+    ul{padding-left:18px;margin:10px 0}
+    li{margin-bottom:6px}
+    footer{background:#020617;color:#c7d2fe;text-align:center;padding:20px;margin-top:40px}
+  </style>
+</head>
+<body>
+<header>
+  <h1>DE_COM</h1>
+  <p>Toko Komputer • Laptop • Aksesoris • Service</p>
+  <nav>
+    <a href="#laptop">Laptop</a>
+    <a href="#aksesoris">Aksesoris</a>
+    <a href="#service">Service</a>
+  </nav>
+</header><section class="hero">
+  <h2>Solusi Teknologi Tanpa Ribet</h2>
+  <p>Harga Jelas • Pelayanan Cepat • Konsultasi Gratis</p>
+</section><div class="container" id="laptop">
+  <h2>💻 Daftar Laptop</h2>
+  <div class="grid">
+    <div class="card">
+      <span class="badge">Hemat</span>
+      <h3>Laptop Core i3</h3>
+      <ul>
+        <li>RAM 8GB</li>
+        <li>SSD 256GB</li>
+        <li>Layar 14 inch</li>
+      </ul>
+      <p class="price">Rp 5.500.000</p>
+      <button>Beli</button>
+    </div>
+    <div class="card">
+      <h3>Laptop Core i5</h3>
+      <ul>
+        <li>RAM 16GB</li>
+        <li>SSD 512GB</li>
+        <li>Cocok kerja & kuliah</li>
+      </ul>
+      <p class="price">Rp 7.800.000</p>
+      <button>Beli</button>
+    </div>
+    <div class="card">
+      <span class="badge">Gaming</span>
+      <h3>Laptop Gaming RTX</h3>
+      <ul>
+        <li>RAM 16GB</li>
+        <li>SSD 1TB</li>
+        <li>VGA Dedicated</li>
+      </ul>
+      <p class="price">Rp 15.000.000</p>
+      <button>Beli</button>
+    </div>
+  </div>
+</div><div class="container" id="aksesoris">
+  <h2>🖱️ Aksesoris Komputer</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Mouse Gaming</h3>
+      <ul>
+        <li>DPI Tinggi</li>
+        <li>RGB Light</li>
+      </ul>
+      <p class="price">Rp 150.000</p>
+    </div>
+    <div class="card">
+      <h3>Keyboard Mechanical</h3>
+      <ul>
+        <li>Blue Switch</li>
+        <li>Anti Ghosting</li>
+      </ul>
+      <p class="price">Rp 350.000</p>
+    </div>
+    <div class="card">
+      <h3>Flashdisk 64GB</h3>
+      <ul>
+        <li>USB 3.0</li>
+        <li>Garansi Resmi</li>
+      </ul>
+      <p class="price">Rp 90.000</p>
+    </div>
+  </div>
+</div><div class="container" id="service">
+  <h2>🛠️ Layanan Service</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Install Ulang Windows</h3>
+      <ul>
+        <li>Windows + Driver</li>
+        <li>Aplikasi Standar</li>
+      </ul>
+      <p class="price">Rp 150.000</p>
+    </div>
+    <div class="card">
+      <h3>Service Hardware</h3>
+      <ul>
+        <li>Laptop & PC</li>
+        <li>Cek & Perbaikan</li>
+      </ul>
+      <p class="price">Mulai Rp 200.000</p>
+    </div>
+    <div class="card">
+      <h3>Upgrade SSD / RAM</h3>
+      <ul>
+        <li>Lebih Cepat</li>
+        <li>Garansi Pemasangan</li>
+      </ul>
+      <p class="price">Mulai Rp 250.000</p>
+    </div>
+  </div>
+</div><footer>
+  <p>© 2026 DE_COM • Toko Komputer Modern & Terpercaya</p>
+</footer>
+</body>
+</html>
